@@ -1,41 +1,64 @@
-# Case 001 — Cerber Ransomware Infection Analysis
+# Network Traffic Analysis & Digital Forensics
 
-## Overview
+## Project Overview
 
-An independent network forensic investigation of a suspected Cerber ransomware infection using a publicly available PCAP dataset.
+A collection of independent network forensic investigations focused on identifying suspicious network activity, reconstructing malware infection chains, extracting Indicators of Compromise (IOCs), and performing SOC incident triage.
 
-## Case Details
+## Objectives
 
-| Parameter | Details |
-|---|---|
-| Case ID | 001 |
-| Dataset | Thanks, Brian |
-| Incident date | 27 January 2017 |
-| Total packets | 6,033 |
-| Primary tool | Wireshark |
-| Malware family | Cerber Ransomware |
-| Suspected exploit kit | RIG |
-| Severity | High |
-| Disposition | Escalate |
+- Develop practical network forensic investigation skills.
+- Identify malicious and suspicious network communications.
+- Reconstruct malware infection chains and timelines.
+- Extract and document Indicators of Compromise.
+- Perform incident classification and severity assessment.
+- Produce structured forensic investigation reports.
 
-## Investigation Scope
+## Tools
 
-- Protocol, endpoint and conversation analysis
-- Suspicious HTTP and UDP communication
-- Malware infection chain reconstruction
-- Ransomware identification
-- IOC extraction and SHA-256 hashing
+- Wireshark
+- Linux
+- SHA-256 hashing utilities
+
+## Investigation Methodology
+
+1. Capture overview
+2. Protocol analysis
+3. Endpoint identification
+4. Conversation analysis
+5. DNS and HTTP analysis
+6. Malicious traffic investigation
+7. Infection chain reconstruction
+8. IOC extraction
+9. Timeline reconstruction
+10. Incident classification
+11. Forensic reporting
+
+## Investigations
+
+| Case ID | Investigation | Report | Status |
+|---|---|---|---|
+| 001 | [Cerber Ransomware Infection Analysis](Investigations/001-Cerber-Ransomware/) | [View PDF](Investigations/001-Cerber-Ransomware/Cerber_Ransomware_InvestigationReport.pdf) | Completed |
+
+Additional investigations will be added as the project progresses.
+
+## Skills Demonstrated
+
+- Network traffic analysis
+- Network forensics
+- Malware traffic analysis
+- Packet inspection
+- IOC extraction
+- Evidence correlation
 - Incident timeline reconstruction
-- SOC incident classification
+- SOC alert triage
+- Technical report writing
 
-## Investigation Report
+## Disclaimer
 
-[View Full Investigation Report](Cerber_Ransomware_InvestigationReport.pdf)
+All investigations are conducted using publicly available cybersecurity training datasets for educational and defensive security purposes. Findings are based on available evidence, and investigation limitations are documented in the respective reports.
 
-## Dataset Source
+## Author
 
-[Malware-Traffic-Analysis.net — January 28, 2017](https://www.malware-traffic-analysis.net/2017/01/28/index.html)
+**Ayaan Kazi**
 
-## Limitations
-
-This investigation was conducted independently using network-level evidence. Malware execution, actual file encryption and definitive exploit kit attribution were not independently confirmed.
+B.Tech Computer Science and Engineering (Cybersecurity)
