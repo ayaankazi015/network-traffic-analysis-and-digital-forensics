@@ -30,7 +30,7 @@ An independent network forensic investigation of a suspected Cerber ransomware i
 
 ## Investigation Report
 
-[View Full Investigation Report](Investigation-Report.pdf)
+[View Full Investigation Report](Cerber_Ransomware_InvestigationReport.pdf)
 
 ## Dataset Source
 
