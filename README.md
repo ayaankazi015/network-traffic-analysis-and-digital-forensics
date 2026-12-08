@@ -1,5 +1,3 @@
-# network-traffic-analysis-and-digital-forensics
-Independent network forensic investigations, PCAP analysis, malware traffic analysis, IOC extraction and SOC incident triage.
 # Network Traffic Analysis & Digital Forensics
 
 ## Project Overview
@@ -37,11 +35,23 @@ A collection of independent network forensic investigations focused on identifyi
 
 ## Investigations
 
-| Case ID | Investigation | Status |
-|---|---|---|
-| 001 | Cerber Ransomware Infection Analysis | Completed |
+| Case ID | Investigation | Report | Status |
+|---|---|---|---|
+| 001 | [Cerber Ransomware Infection Analysis](Investigations/001-Cerber-Ransomware/) | [View PDF](Investigations/001-Cerber-Ransomware/Cerber_Ransomware_InvestigationReport.pdf) | Completed |
 
 Additional investigations will be added as the project progresses.
+
+## Skills Demonstrated
+
+- Network traffic analysis
+- Network forensics
+- Malware traffic analysis
+- Packet inspection
+- IOC extraction
+- Evidence correlation
+- Incident timeline reconstruction
+- SOC alert triage
+- Technical report writing
 
 ## Disclaimer
 
