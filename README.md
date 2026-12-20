@@ -18,6 +18,8 @@ A collection of independent network forensic investigations focused on identifyi
 - Wireshark
 - Linux
 - SHA-256 hashing utilities
+- Snort and Suricata alert logs
+- VirusTotal (hash reputation lookup)
 
 ## Investigation Methodology
 
@@ -38,6 +40,7 @@ A collection of independent network forensic investigations focused on identifyi
 | Case ID | Investigation | Report | Status |
 |---|---|---|---|
 | 001 | [Cerber Ransomware Infection Analysis](Investigations/001-Cerber-Ransomware/) | [View PDF](Investigations/001-Cerber-Ransomware/Cerber_Ransomware_InvestigationReport.pdf) | Completed |
+| 002 | [Malware Infection & IDS Alert Analysis](Investigations/002-Malware-Infection-IDS-Analysis/) | [View PDF](Investigations/002-Malware-Infection-IDS-Analysis/PCAP-002-Full-Report.pdf) · [Summary](Investigations/002-Malware-Infection-IDS-Analysis/PCAP-002-Executive-Summary.pdf) | Completed |
 
 Additional investigations will be added as the project progresses.
 
